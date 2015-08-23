@@ -2,7 +2,7 @@
 
 ## Constructor Summary
 **Label()**  
-**Label(String text)**  
+**Label(_String_ text)**  
 
 ## Method Summary
 _Number_ **getHorizontalAlignment()**  
