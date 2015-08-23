@@ -1,5 +1,3 @@
-# Class Button
-
 ## Constructor Summary
 **Button()**  
 **Button(_String_ text)**  
