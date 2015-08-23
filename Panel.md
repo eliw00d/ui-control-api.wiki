@@ -1,7 +1,7 @@
 # Class Panel
 
 ## Constructor Summary
-Panel()
+**Panel()**  
 
 ## Method Summary
 _void_ **onAdd(_String_ path)**  
