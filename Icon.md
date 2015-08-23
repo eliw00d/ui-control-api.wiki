@@ -2,11 +2,11 @@
 
 ## Constructor Summary
 **Icon()**  
-**Icon(String icon)**  
+**Icon(_String_ icon)**  
 
 ## Method Summary
 _String_ **getIcon()**  
-_void_ **setIcon(String icon)**  
-_void_ **onAdd(String path)**  
+_void_ **setIcon(_String_ icon)**  
+_void_ **onAdd(_String_ path)**  
 
 ## Inherited Method Summary
