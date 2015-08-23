@@ -1,5 +1,3 @@
-# Class Label
-
 ## Constructor Summary
 **Label()**  
 **Label(_String_ text)**  
