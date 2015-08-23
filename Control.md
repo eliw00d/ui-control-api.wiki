@@ -1,5 +1,3 @@
-# Class Control
-
 ## Method Summary
 _String_ **getPath()**  
 _void_ **setPath(_String_ path)**  
