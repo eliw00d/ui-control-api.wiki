@@ -22,3 +22,4 @@ _void_ **setCallback(_Function_ func)**
 _void_ **onAdd(_String_ path)**  
 
 ## Inherited Method Summary
+See [Control](https://github.com/eliw00d/UIControlAPI/wiki/Control)
