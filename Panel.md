@@ -1,5 +1,3 @@
-# Class Panel
-
 ## Constructor Summary
 **Panel()**  
 
