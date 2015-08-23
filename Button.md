@@ -2,23 +2,23 @@
 
 ## Constructor Summary
 **Button()**  
-**Button(String text)**  
-**Button(nil, String icon)**  
-**Button(String text, String icon)**  
+**Button(_String_ text)**  
+**Button(nil, _String_ icon)**  
+**Button(_String_ text, _String_ icon)**  
 
 ## Method Summary
 _Boolean_ **isEnabled()**  
-_void_ **setEnabled(Boolean isEnabled)**  
+_void_ **setEnabled(_Boolean_ isEnabled)**  
 _String_ **getIcon()**  
-_void_ **setIcon(String icon)**  
+_void_ **setIcon(_String_ icon)**  
 _Number_ **getIconStyle()**  
-_void_ **setIconStyle(Number iconStyle)**  
+_void_ **setIconStyle(_Number_ iconStyle)**  
 _String_ **getTag()**  
-_void_ **setTag(String tag)**  
+_void_ **setTag(_String_ tag)**  
 _String_ **getText()**  
-_void_ **setText(String text)**  
+_void_ **setText(_String_ text)**  
 _String_ **getCallback()**  
-_void_ **setCallback(Function func)**  
-_void_ **onAdd(String path)**  
+_void_ **setCallback(_Function_ func)**  
+_void_ **onAdd(_String_ path)**  
 
 ## Inherited Method Summary
