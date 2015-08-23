@@ -1,5 +1,3 @@
-# Class StatusIndicator
-
 ## Constructor Summary
 **StatusIndicator()**  
 
