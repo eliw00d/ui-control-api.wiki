@@ -1,5 +1,3 @@
-# Icon Class
-
 ## Constructor Summary
 **Icon()**  
 **Icon(_String_ icon)**  
