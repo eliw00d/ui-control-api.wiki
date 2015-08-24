@@ -1,5 +1,5 @@
 * Classes
-  * Color
+  * [Color](https://github.com/eliw00d/UIControlAPI/wiki/Color)
   * [Control](https://github.com/eliw00d/UIControlAPI/wiki/Control)    
     * [Button](https://github.com/eliw00d/UIControlAPI/wiki/Button)
     * [Icon](https://github.com/eliw00d/UIControlAPI/wiki/Icon)
