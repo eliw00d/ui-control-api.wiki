@@ -1,5 +1,6 @@
 ## Constructor Summary
 **StatusIndicator()**  
+**StatusIndicator(_Number_ value)**
 
 ## Method Summary
 _Number_ **getValue()**
