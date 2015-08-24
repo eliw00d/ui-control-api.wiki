@@ -6,20 +6,43 @@
 
 ## Method Summary
 _Boolean_ **isEnabled()**
-> Returns whether the button is enabled.
+> Gets whether the button is enabled. Default is true.
 
-_void_ **setEnabled(_Boolean_ isEnabled)**  
-_String_ **getIcon()**  
-_void_ **setIcon(_String_ icon)**  
-_Number_ **getIconStyle()**  
-_void_ **setIconStyle(_Number_ iconStyle)**  
-_String_ **getTag()**  
-_void_ **setTag(_String_ tag)**  
-_String_ **getText()**  
-_void_ **setText(_String_ text)**  
-_String_ **getCallback()**  
-_void_ **setCallback(_Function_ func)**  
-_void_ **onAdd(_String_ path)**  
+_void_ **setEnabled(_Boolean_ isEnabled)**
+> Sets whether the button is enabled. 
+
+_String_ **getIcon()**
+> Gets the icon for the button.
+
+_void_ **setIcon(_String_ icon)**
+> Sets the icon for the button. Format is "ModIcons_<ModID>_<Filename>". Filename can include subfolders.
+
+_Number_ **getIconStyle()**
+> Gets the icon style for the button. Default is BIS_Icon.
+
+_void_ **setIconStyle(_Number_ iconStyle)**
+> Sets the icon style for the button. Options are: BIS_Icon, BIS_IconState. 
+
+_String_ **getTag()**
+> Gets the tag for the button. Default is "".
+
+_void_ **setTag(_String_ tag)**
+> Sets the tag for the button.
+
+_String_ **getText()**
+> Gets the text for the button. Default is "".
+
+_void_ **setText(_String_ text)**
+> Sets the text for the button. 
+
+_String_ **getCallback()**
+> Gets the callback for the button. 
+
+_void_ **setCallback(_Function_ func)**
+> Sets the callback for the button.
+
+_void_ **onAdd(_String_ path)**
+> 
 
 ## Inherited Method Summary
 See [Control](https://github.com/eliw00d/UIControlAPI/wiki/Control)
