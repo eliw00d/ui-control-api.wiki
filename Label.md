@@ -37,7 +37,7 @@ _String_ **getText()**
 > Gets the text of the label. Default is "".
 
 _void_ **setText(_String_ text)**
-> Sets the text of the label. Options are: "$<ModID>:<LocStringID>", and "$<LocStringID>".
+> Sets the text of the label. Options are: "$\<ModID>:\<LocStringID>", and "$\<LocStringID>".
 
 _void_ **onAdd(_String_ path)**
 > Adds the label to the given path. Do not call this method, it is called automatically by the adding Control.
