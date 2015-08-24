@@ -5,9 +5,8 @@
 **Button(_String_ text, _String_ icon)**  
 
 ## Method Summary
-_Boolean_ **isEnabled()**  
+_Boolean_ **isEnabled()**
 > Returns whether the button is enabled.
-
 _void_ **setEnabled(_Boolean_ isEnabled)**  
 _String_ **getIcon()**  
 _void_ **setIcon(_String_ icon)**  
