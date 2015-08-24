@@ -10,7 +10,7 @@ _void_ **setValue(_Number_ value)**
 > Sets the value for the status indicator.
 
 _void_ **onAdd(_String_ path)**
-> Adds the status indicator to the given path.
+> Adds the status indicator to the given path. Do not call this method, it is called automatically by the adding Control.
 
 ## Inherited Method Summary
 See [Control](https://github.com/eliw00d/UIControlAPI/wiki/Control)
