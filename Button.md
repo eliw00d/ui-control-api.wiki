@@ -15,7 +15,7 @@ _String_ **getIcon()**
 > Gets the icon for the button.
 
 _void_ **setIcon(_String_ icon)**
-> Sets the icon for the button. Format is "ModIcons_<ModID>_<Filename>". Filename can include subfolders.
+> Sets the icon for the button. Format is "ModIcons_\<ModID>_\<Filename>". Filename can include subfolders.
 
 _Number_ **getIconStyle()**
 > Gets the icon style for the button. Default is BIS_Icon.
