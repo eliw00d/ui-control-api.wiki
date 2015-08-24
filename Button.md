@@ -15,13 +15,13 @@ _String_ **getIcon()**
 > Gets the icon for the button. Default is "".
 
 _void_ **setIcon(_String_ icon)**
-> Sets the icon for the button. Format is "ModIcons_\<ModID>_\<Filename>". Filename can include subfolders.
+> Sets the icon for the button. Options are: "ModIcons_\<ModID>_\<Filename>", where Filename can include subfolders.
 
 _Number_ **getIconStyle()**
 > Gets the icon style for the button. Default is BIS_Icon.
 
 _void_ **setIconStyle(_Number_ iconStyle)**
-> Sets the icon style for the button. Options are: BIS_Icon, BIS_IconState. 
+> Sets the icon style for the button. Options are: BIS_Icon, and BIS_IconState. 
 
 _String_ **getTag()**
 > Gets the tag for the button. Default is "".
