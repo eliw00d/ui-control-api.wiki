@@ -6,7 +6,7 @@ _void_ **setPath(_String_ path)**
 > Sets the path of the control. 
 
 _String_ **getName()**
-> Gets the name of the control. 
+> Gets the name of the control. Default is "".
 
 _void_ **setName(_String_ name)**
 > Sets the name of the control. 
