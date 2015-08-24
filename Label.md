@@ -34,7 +34,7 @@ _void_ **setFontSize(_Number_ fontSize)**
 > Sets the font size of the label.
 
 _String_ **getText()**
-> Gets the text of the label. Default is "".
+> Gets the text of the label. Default is Loc_Empty().
 
 _void_ **setText(_String_ text)**
 > Sets the text of the label. Options are: "$\<LocStringID>", and "$\<ModID>:\<LocStringID>".
