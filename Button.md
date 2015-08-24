@@ -36,10 +36,10 @@ _void_ **setText(_String_ text)**
 > Sets the text for the button. 
 
 _String_ **getCallback()**
-> Gets the callback for the button. 
+> Gets the callback for the button. Default is "".
 
 _void_ **setCallback(_Function_ func)**
-> Sets the callback for the button. Function can be anonymous.
+> Sets the callback for the button. 
 
 _void_ **onAdd(_String_ path)**
 > Adds the button to the given path. Do not call this method, it is called automatically by the adding Control.
