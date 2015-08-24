@@ -1,1 +1,1 @@
-Custom icon style. 
+Custom icon style. Requires _up, _down, _over, and _disabled icons for handling mouseup, mousedown, mouseover, and disabled events.
