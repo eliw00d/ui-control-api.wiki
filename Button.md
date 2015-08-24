@@ -1,7 +1,5 @@
 ## Constructor Summary
-**Button()**  
-**Button(_String_ text)**  
-**Button(nil, _String_ icon)**  
+**Button()**    
 **Button(_String_ text, _String_ icon)**  
 
 ## Method Summary
