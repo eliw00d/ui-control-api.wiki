@@ -1,1 +1,1 @@
-Default icon style. Applies filters to the icon for mouseover, mousedown, and disabled events.
+Default button icon style. Applies filters to the icon for mouseover, mousedown, and disabled events.
