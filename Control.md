@@ -33,7 +33,7 @@ _void_ **setBounds(_Number_ x, _Number_ y, _Number_ width, _Number_ height)**
 > Sets the bounds of the control. 
 
 _Color_ **getColor()**
-> Gets the color of the control. Default is Color(0, 0, 0, 0).
+> Gets the color of the control. Default is nil.
 
 _void_ **setColor(_Color_ color)**
 > Sets the color of the control.
