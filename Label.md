@@ -4,16 +4,16 @@
 
 ## Method Summary
 _Number_ **getHorizontalAlignment()**
-> Gets the horizontal alignment for the label. Default is LAH_Justify.
+> Gets the horizontal alignment for the label. Default is [LAH_Justify](https://github.com/eliw00d/UIControlAPI/wiki/LAH_Justify).
 
 _void_ **setHorizontalAlignment(_Number_ horizontalAlignment)**
-> Sets the horizontal alignment for the label. Options are: LAH_Justify, LAH_Left, LAH_Center, and LAH_Right.
+> Sets the horizontal alignment for the label. Options are: [LAH_Justify](https://github.com/eliw00d/UIControlAPI/wiki/LAH_Justify), [LAH_Left](https://github.com/eliw00d/UIControlAPI/wiki/LAH_Left), [LAH_Center](https://github.com/eliw00d/UIControlAPI/wiki/LAH_Center), and [LAH_Right](https://github.com/eliw00d/UIControlAPI/wiki/LAH_Right).
 
 _Number_ **getVerticalAlignment()**
-> Gets the vertical alignment for the label. Default is LAV_None.
+> Gets the vertical alignment for the label. Default is [LAV_None](https://github.com/eliw00d/UIControlAPI/wiki/LAV_None).
 
 _void_ **setVerticalAlignment(_Number_ verticalAlignment)**
-> Sets the vertical alignment for the label. Options are: LAV_None, LAV_Top, LAV_Center, and LAV_Bottom.
+> Sets the vertical alignment for the label. Options are: [LAV_None](https://github.com/eliw00d/UIControlAPI/wiki/LAV_None), [LAV_Top](https://github.com/eliw00d/UIControlAPI/wiki/LAV_Top), [LAV_Center](https://github.com/eliw00d/UIControlAPI/wiki/LAV_Center), and [LAV_Bottom](https://github.com/eliw00d/UIControlAPI/wiki/LAV_Bottom).
 
 _Boolean_ **isBolded()**
 > Gets whether the label is bolded. Default is false.
