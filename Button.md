@@ -28,7 +28,7 @@ _void_ **setTag(_String_ tag)**
 > Sets the tag for the button.
 
 _String_ **getText()**
-> Gets the text for the button. Default is "".
+> Gets the text for the button. Default is Loc_Empty().
 
 _void_ **setText(_String_ text)**
 > Sets the text for the button. 
