@@ -6,7 +6,7 @@
 
 ## Method Summary
 _Boolean_ **isEnabled()**  
-  Returns whether the button is enabled.
+    Returns whether the button is enabled.
 
 _void_ **setEnabled(_Boolean_ isEnabled)**  
 _String_ **getIcon()**  
