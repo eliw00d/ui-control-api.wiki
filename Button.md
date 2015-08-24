@@ -16,7 +16,7 @@ _void_ **setIcon(_String_ icon)**
 > Sets the icon for the button. Options are: "ModIcons_\<ModID>_\<Filename>", where Filename can include subfolders.
 
 _Number_ **getIconStyle()**
-> Gets the icon style for the button. Default is [BIS_Icon](https://github.com/eliw00d/UIControlAPI/wiki/BIS_Icon), .
+> Gets the icon style for the button. Default is [BIS_Icon](https://github.com/eliw00d/UIControlAPI/wiki/BIS_Icon).
 
 _void_ **setIconStyle(_Number_ iconStyle)**
 > Sets the icon style for the button. Options are: [BIS_Icon](https://github.com/eliw00d/UIControlAPI/wiki/BIS_Icon), and [BIS_IconState](https://github.com/eliw00d/UIControlAPI/wiki/BIS_IconState). 
