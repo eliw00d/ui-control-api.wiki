@@ -12,7 +12,7 @@ _void_ **setEnabled(_Boolean_ isEnabled)**
 > Sets whether the button is enabled. 
 
 _String_ **getIcon()**
-> Gets the icon for the button.
+> Gets the icon for the button. Default is "".
 
 _void_ **setIcon(_String_ icon)**
 > Sets the icon for the button. Format is "ModIcons_\<ModID>_\<Filename>". Filename can include subfolders.
@@ -39,10 +39,10 @@ _String_ **getCallback()**
 > Gets the callback for the button. 
 
 _void_ **setCallback(_Function_ func)**
-> Sets the callback for the button.
+> Sets the callback for the button. Function can be anonymous.
 
 _void_ **onAdd(_String_ path)**
-> 
+> Adds the button to the given path.
 
 ## Inherited Method Summary
 See [Control](https://github.com/eliw00d/UIControlAPI/wiki/Control)
