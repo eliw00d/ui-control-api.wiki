@@ -41,6 +41,9 @@ _void_ **setColor(_Color_ color)**
 _Table_ **getChildren()**
 > Gets the children of the control. Default is {}.
 
+_Table_ **has(_Control_ child)**
+> Checks to see if this Control has a given Child. Default is false.
+
 _void_ **add(_Control_ child)**
 > Adds a child to the control. 
 
