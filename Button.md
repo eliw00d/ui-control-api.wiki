@@ -1,6 +1,6 @@
 ## Constructor Summary
-**Button()**    
-**Button(_String_ text, _String_ icon)**  
+**Button:new()**    
+**Button:new(_String_ text, _String_ icon)**  
 
 ## Method Summary
 _Boolean_ **isEnabled()**
@@ -39,7 +39,7 @@ _String_ **getCallback()**
 _void_ **setCallback(_Function_ func)**
 > Sets the callback for the button. 
 
-_void_ **onAdd(_String_ path)**
+_void_ **_onAdd(_String_ path)**
 > Adds the button to the given path. Do not call this method, it is called automatically by the adding control.
 
 ## Inherited Method Summary
