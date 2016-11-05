@@ -1,6 +1,6 @@
 ## Constructor Summary
-**Label()**  
-**Label(_String_ text)**  
+**Label:new()**  
+**Label:new(_String_ text)**  
 
 ## Method Summary
 _Number_ **getHorizontalAlignment()**
@@ -38,9 +38,6 @@ _String_ **getText()**
 
 _void_ **setText(_String_ text)**
 > Sets the text of the label. Options are: "$\<LocStringID>", and "$\<ModID>:\<LocStringID>".
-
-_void_ **onAdd(_String_ path)**
-> Adds the label to the given path. Do not call this method, it is called automatically by the adding control.
 
 ## Inherited Method Summary
 See [Control](https://github.com/eliw00d/UIControlAPI/wiki/Control)
