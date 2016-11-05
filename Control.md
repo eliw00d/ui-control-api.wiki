@@ -47,9 +47,6 @@ _Table_ **has(_Control_ child)**
 _void_ **add(_Control_ child)**
 > Adds a child to the control. 
 
-_void_ **_onAdd(_String_ path)**
-> Adds the control to the given path. Do not call this method, it is called automatically by the adding control.
-
 _void_ **clear()**  
 > Clears the children of the control. 
 
